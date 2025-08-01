@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portrait Pencil Drawings</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+  @keyframes lightningGlow {
+    0%, 100% {
+      text-shadow: 0 0 5px #fff, 0 0 10px #00f, 0 0 20px #0ff, 0 0 40px #0ff;
+    }
+    50% {
+      text-shadow: 0 0 10px #fff, 0 0 20px #0ff, 0 0 30px #0ff, 0 0 60px #0ff;
+    }
+  }
+
+  .lightning-text {
+    font-weight: 800;
+    color: white;
+    background: linear-gradient(90deg, #00ffff, #00f, #ff00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 2px 2px 5px #0ff, 0 0 15px #00f;
+    animation: lightningGlow 2s infinite alternate;
+  }
+</style>
+  <style>
+    .bg-hero {
+      background-image: url('https://img.freepik.com/free-vector/watercolor-world-art-day-background_23-2149327049.jpg'); /* Replace this */
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="text-gray-800 bg-gray-100">
+  <!-- Hero Section -->
+  <section class="bg-hero h-screen text-white flex items-center justify-center">
+    <div class="bg-black bg-opacity-60 p-8 rounded-xl text-center">
+      <h1 class="text-4xl md:text-5xl lightning-text mb-4"></h1>
+      <p class="text-lg mb-6">Capture your memories with handmade, realistic pencil sketches.</p>
+      <a href="#contact" class="bg-white text-black font-semibold px-6 py-3 rounded shadow hover:bg-gray-200 transition">Order Now</a>
+    </div>
+  </section>
+
+  <!-- Categories Section with Images -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-12">Drawing Categories</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        
+        <!-- Family Drawing -->
+        <div class="bg-gray-50 p-4 rounded shadow hover:shadow-lg transition">
+          <img src="https://i.pinimg.com/736x/08/ac/4c/08ac4c16867be1b99fb12e4024ad4694.jpg" alt="Family Drawing" class="rounded-md mb-4 mx-auto">
+          <h3 class="text-xl font-bold mb-2">👨‍👩‍👧 Family Drawing</h3>
+          <p>Ideal for gifts or capturing memories. Up to 5 family members included.</p>
+        </div>
+
+        <!-- Baby Drawing -->
+        <div class="bg-gray-50 p-4 rounded shadow hover:shadow-lg transition">
+          <img src="https://i.pinimg.com/736x/da/98/5d/da985d31b50066390b72a9435fe759df.jpg" alt="Baby Drawing" class="rounded-md mb-4 mx-auto">
+          <h3 class="text-xl font-bold mb-2">👶 Baby Drawing</h3>
+          <p>Capture every little detail of your baby in a timeless pencil sketch.</p>
+        </div>
+
+        <!-- Couple Drawing -->
+        <div class="bg-gray-50 p-4 rounded shadow hover:shadow-lg transition">
+          <img src="https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto/gigs3/179282531/original/2ba119ff9fff8fd48093b97593efe5fef5bfe87f/draw-your-photo-as-traditional-pencil-sketch.jpg" alt="Couple Drawing" class="rounded-md mb-4 mx-auto">
+          <h3 class="text-xl font-bold mb-2">💑 Couple Drawing</h3>
+          <p>Perfect for anniversaries, weddings, or personal keepsakes.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="py-12 bg-gray-50">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-semibold mb-8">Pricing</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <div class="bg-white border p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Single Portrait</h4>
+          <p class="text-gray-700 mb-2">₹499</p>
+          <p class="text-sm text-gray-500">1 face, A4 size</p>
+        </div>
+        <div class="bg-white border p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Couple Portrait</h4>
+          <p class="text-gray-700 mb-2">₹999</p>
+          <p class="text-sm text-gray-500">2 faces, A3 size</p>
+        </div>
+        <div class="bg-white border p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Family/Group</h4>
+          <p class="text-gray-700 mb-2">₹1499
+            ++</p>
+          <p class="text-sm text-gray-500">Up to 5 faces, A3 or A2 size</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reference Image -->
+  <section class="py-12 bg-white">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-semibold mb-8">Reference Portrait Example</h2>
+      <img src="https://e1.pxfuel.com/desktop-wallpaper/268/173/desktop-wallpaper-draw-a-realistic-pencil-sketch-portrait-from-a-by-ag-chowdhury-realistic-drawing.jpg" alt="Sample Portrait Drawing" class="mx-auto rounded-lg shadow-lg max-w-md">
+      <p class="mt-4 text-sm text-gray-500">Real pencil work – drawn by hand with attention to detail.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-12 bg-gray-100">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-semibold mb-6">Contact & Order</h2>
+      <p class="mb-2">📞 WhatsApp: <a href="https://wa.me/919965262733" class="text-blue-600 hover:underline">+91 99652 62733</a></p>
+      <p class="mb-2">📧 Email: <a href="mailto:vimalmuthu46@example.com" class="text-blue-600 hover:underline">vimalmuthu46@example.com</a></p>
+      <p class="mb-4">📍 Delivery all over Tamilnadu</p>
+      <a href="https://www.instagram.com/___vimal__arts_03?igsh=Zm5lMGg4ZW1rd20w" target="_blank" class="inline-block mt-4 bg-pink-600 text-white px-6 py-2 rounded hover:bg-pink-700 transition">
+        🌸 Follow on Instagram
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white text-center py-6 border-t mt-10">
+    <p class="text-sm text-gray-500">&copy; 2025 Portrait Sketches by [VIMAL]. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
